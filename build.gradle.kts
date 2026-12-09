@@ -33,7 +33,7 @@ dependencies {
     implementation("io.javalin.community.openapi:javalin-openapi-plugin:7.3.0") // for /openapi route with JSON scheme
     implementation("io.javalin.community.openapi:javalin-swagger-plugin:7.3.0") // for Swagger UI
     implementation("io.javalin.community.openapi:javalin-redoc-plugin:7.2.4") // for ReDoc UI
-    implementation("io.javalin:javalin-rendering:7.2.4")
+    implementation("io.javalin:javalin-rendering:7.3.0")
     implementation("tools.jackson.module:jackson-module-kotlin:3.3.0")
     implementation("tools.jackson.core:jackson-databind:3.3.0")
     implementation("io.github.oshai:kotlin-logging-jvm:8.0.7")
