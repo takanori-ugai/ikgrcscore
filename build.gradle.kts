@@ -78,10 +78,7 @@ tasks {
             xml.required.set(true) // checkstyle like format mainly for integrations like Jenkins
             // similar to the console output, contains issue signature to manually edit baseline files
             txt.required.set(true)
-            /**
-             * standardized SARIF format (https://sarifweb.azurewebsites.net/) to support integrations
-             *  with Github Code Scanning
-             */
+            // Standardized SARIF format (https://sarifweb.azurewebsites.net/) for GitHub Code Scanning.
             sarif.required.set(true)
         }
     }
