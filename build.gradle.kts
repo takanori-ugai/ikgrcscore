@@ -37,7 +37,7 @@ dependencies {
     implementation("tools.jackson.module:jackson-module-kotlin:3.3.0")
     implementation("tools.jackson.core:jackson-databind:3.3.0")
     implementation("io.github.oshai:kotlin-logging-jvm:8.0.7")
-    implementation("org.xerial:sqlite-jdbc:3.54.1.0")
+    implementation("org.xerial:sqlite-jdbc:3.55.0.0")
     implementation("com.zaxxer:HikariCP:7.1.0")
 
 //    runtimeOnly("org.slf4j:slf4j-simple:2.+")
